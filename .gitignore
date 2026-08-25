@@ -1,1 +1,4 @@
 target/
+
+# Local ephemeral development helpers
+.scratch/
